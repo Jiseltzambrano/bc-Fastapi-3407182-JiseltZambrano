@@ -1,0 +1,12 @@
+[project]
+name = "furniture-store-api"
+version = "1.0.0"
+description = "API de tienda de muebles con FastAPI"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi[standard]>=0.115.0",
+]
+
+[tool.uv]
+package = false
